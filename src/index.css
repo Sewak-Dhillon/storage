@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hides scrollbar for Webkit browsers (Chrome, Safari) */
+.scrollbar-hidden::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Hides scrollbar for Firefox */
+  .scrollbar-hidden {
+    scrollbar-width: none; /* Hides scrollbar in Firefox */
+  }
+  
+  /* General styles */
+  .scrollbar-hidden {
+    -ms-overflow-style: none; /* Hides scrollbar in IE/Edge */
+    overflow: auto; /* Ensures scrolling is still functional */
+  }
+
+  input[type="checkbox"]{
+    cursor: pointer;
+  }
+
+#proxy-renderer {
+  height: 30rem;
+  width: 100%;
+}
+
+#proxy-renderer #msdoc-renderer {
+  height: 30rem;
+  width: 100%;
+}
+
+#proxy-renderer #image-renderer {
+  height: 30rem;
+  width: 100%;
+}
+
+#proxy-renderer #txt-renderer {
+  height: 30rem;
+  width: 100%;
+}
+#proxy-renderer #pdf-renderer {
+  height: 30rem;
+  width: 100%;
+}
+  
+.active{
+  background-color: #eef2ff;
+}
+
+.activeSmall{
+  background-color: #e0e7ff;
+  color: black;
+}
